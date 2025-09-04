@@ -1,0 +1,8 @@
+{
+  "6700012": { "city": "Himeji", "ward": "Shikamaku", "areaKey": "himeji_shikamaku" },
+  "6700015": { "city": "Himeji", "ward": "Nishinobusue", "areaKey": "himeji_nishinobusue" },
+  "6700021": { "city": "Himeji", "ward": "Yamanoi", "areaKey": "himeji_yamanoi" },
+  "6700034": { "city": "Himeji", "ward": "Kameyama", "areaKey": "himeji_kameyama" },
+  "6700044": { "city": "Himeji", "ward": "Kitayashiki", "areaKey": "himeji_kitayashiki" },
+  "6700056": { "city": "Himeji", "ward": "Minamiyashiki", "areaKey": "himeji_minamiyashiki" }
+}

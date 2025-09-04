@@ -1,0 +1,80 @@
+{
+  "himeji_shikamaku": {
+    "schedule": {
+      "burnable": "Monday, Thursday",
+      "nonburnable": "2nd and 4th Wednesday",
+      "recyclables": "Friday",
+      "bulky": "Reservation required"
+    },
+    "rules": [
+      "Put out by 8am",
+      "Use designated bags",
+      "Remove caps from bottles"
+    ]
+  },
+  "himeji_nishinobusue": {
+    "schedule": {
+      "burnable": "Tuesday, Friday",
+      "nonburnable": "1st and 3rd Thursday",
+      "recyclables": "Wednesday",
+      "bulky": "Reservation required"
+    },
+    "rules": [
+      "Put out by 8am",
+      "Bundle paper waste",
+      "Separate batteries"
+    ]
+  },
+  "himeji_yamanoi": {
+    "schedule": {
+      "burnable": "Monday, Thursday",
+      "nonburnable": "Tuesday",
+      "recyclables": "Friday",
+      "bulky": "Reservation required"
+    },
+    "rules": [
+      "Use transparent bags",
+      "No collection on holidays",
+      "Sort cans and bottles"
+    ]
+  },
+  "himeji_kameyama": {
+    "schedule": {
+      "burnable": "Tuesday, Friday",
+      "nonburnable": "Wednesday",
+      "recyclables": "Monday",
+      "bulky": "Reservation required"
+    },
+    "rules": [
+      "Put out by 7am",
+      "No plastic bags for recyclables",
+      "Large items: call city office"
+    ]
+  },
+  "himeji_kitayashiki": {
+    "schedule": {
+      "burnable": "Monday, Thursday",
+      "nonburnable": "Friday",
+      "recyclables": "Wednesday",
+      "bulky": "Reservation required"
+    },
+    "rules": [
+      "Use city-approved bags",
+      "No collection during typhoon",
+      "Sort food waste"
+    ]
+  },
+  "himeji_minamiyashiki": {
+    "schedule": {
+      "burnable": "Tuesday, Friday",
+      "nonburnable": "Monday",
+      "recyclables": "Thursday",
+      "bulky": "Reservation required"
+    },
+    "rules": [
+      "Put out by 8am",
+      "No hazardous waste",
+      "Check city website for updates"
+    ]
+  }
+}
